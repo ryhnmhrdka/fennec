@@ -1,0 +1,10 @@
+# Compiled binary
+fennec
+
+# Local scan artifacts
+reports/
+screenshots/
+
+# OS / editor
+.DS_Store
+*.swp
